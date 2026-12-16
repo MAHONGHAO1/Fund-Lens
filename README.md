@@ -1,7 +1,7 @@
-<!-- Copywriting note: Keep plain human voice and clear early-experiment positioning. -->
+<!-- Copywriting note: Keep plain human voice and clear early-experiment positioning. Lead with what it does; avoid self-labels like 老实/坦诚/糊弄. -->
 # 基金观察 · Fund Lens
 
-**先说清每个数字从哪来，再谈收益；数据撑不起区间就老实写「不可用」，绝不填 `0.00%` 糊弄过去。**
+**每个净值都标清来源和日期，收益与回撤全部由 Python 确定性计算；历史不够的指标明确标「不可用」。**
 
 [![tests](https://github.com/MAHONGHAO1/AI-Fund-Management-Platform/actions/workflows/tests.yml/badge.svg)](https://github.com/MAHONGHAO1/AI-Fund-Management-Platform/actions/workflows/tests.yml)
 [![release](https://img.shields.io/badge/release-v0.6.2-blue.svg)](https://github.com/MAHONGHAO1/AI-Fund-Management-Platform/releases/tag/v0.6.2)
@@ -18,10 +18,10 @@
 
 很多轻量净值工具或脚本有个通病：数据源拉不到就悄悄回退成假数或填个 `0.00%`，历史净值只有 10 天也照样给你算“近一年最大回撤”，或者把大模型随口编的数字直接当分析结论贴到页面上。
 
-这个小工具就是为了验证一套**老实的数据口径**：
+这个小工具就是为了验证一套**可追溯的数据口径**：
 
 - **每一只基金都标清楚数字从哪来**：逐只记录是东方财富实时净值、AkShare 回退、本地冻结快照、模拟净值还是离线演示，连带数据日期和失败原因一并摊开给你看。
-- **算不出来就直说「不可用」**：历史长度不够或基准对不上时，界面直接标「不可用」，绝不拿 `0.00%` 凑数。
+- **数据不够时明确标「不可用」**：历史长度不够或基准对不上时，界面直接标出，页面上的每个数字都有真实数据撑着。
 - **AI 只当可选翻译，不碰核心算账**：所有净值标准化、收益与回撤全由 Python 算死；只有你主动填了 Key，AI 才生成解释文本，且必须过数值一致性与非交易词校验——校验不过就整段退回本地确定性模板（详见 [docs/AI_LAYER.md](docs/AI_LAYER.md)）。
 
 ---
@@ -52,11 +52,11 @@ uv run --locked python -m fund_web
 
 ---
 
-## 三、坦诚说边界（什么时候别用它）
+## 三、适用场景
 
-- **不连真实券商或基金账户**，默认持仓是虚构合成样例，**不构成任何投资建议**。
-- **仅监听本地 `127.0.0.1`**，不是多用户在线理财服务，也没有手机端推送。
-- 如果你是来看我目前主力维护的开源工具，建议直接看 [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) 和 [agent-shared-workspace](https://github.com/MAHONGHAO1/agent-shared-workspace)。
+- **适合谁**：想看数据溯源和 AI 输出校验怎么落地的开发者；全程离线可跑，默认使用虚构合成持仓和冻结的公开净值快照。
+- **运行方式**：本地 `127.0.0.1` 单机工作台，不连接券商或基金账户；内容仅作技术演示，不构成投资建议。
+- **想看主力维护的工具**：[RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) 和 [agent-shared-workspace](https://github.com/MAHONGHAO1/agent-shared-workspace)。
 
 ---
 
