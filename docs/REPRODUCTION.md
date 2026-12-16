@@ -11,8 +11,8 @@
 ## Tier 1 · Python 与断网验收（约 2 分钟）
 
 ```bash
-git clone https://github.com/MAHONGHAO1/AI-Fund-Management-Platform.git
-cd AI-Fund-Management-Platform
+git clone https://github.com/MAHONGHAO1/Fund-Lens.git
+cd Fund-Lens
 uv sync --locked
 uv run --locked python -m pytest -q
 uv run --locked python scripts/verify_offline_fixtures.py --output work/offline-fixture-verification.json

@@ -3,12 +3,12 @@
 
 **每个净值都标清来源和日期，收益与回撤全部由 Python 确定性计算；历史不够的指标明确标「不可用」。**
 
-[![tests](https://github.com/MAHONGHAO1/AI-Fund-Management-Platform/actions/workflows/tests.yml/badge.svg)](https://github.com/MAHONGHAO1/AI-Fund-Management-Platform/actions/workflows/tests.yml)
-[![release](https://img.shields.io/badge/release-v0.6.2-blue.svg)](https://github.com/MAHONGHAO1/AI-Fund-Management-Platform/releases/tag/v0.6.2)
+[![tests](https://github.com/MAHONGHAO1/Fund-Lens/actions/workflows/tests.yml/badge.svg)](https://github.com/MAHONGHAO1/Fund-Lens/actions/workflows/tests.yml)
+[![release](https://img.shields.io/badge/release-v0.6.2-blue.svg)](https://github.com/MAHONGHAO1/Fund-Lens/releases/tag/v0.6.2)
 [![license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![静态演示](https://img.shields.io/badge/demo-mahonghao1.github.io%2Fdemo-c43c1c.svg)](https://mahonghao1.github.io/demo/)
 
-> **定位说明**：这是我在写具身数据工具 [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) 之前做的一个**早期数据溯源练手项目**（`v0.6.2`）。目前作为归档实验保留，不再做大功能扩张。
+> **定位说明**：这是我在写具身数据工具 [RoboData](https://github.com/MAHONGHAO1/RoboData-Workbench) 之前做的一个**早期数据溯源练手项目**（`v0.6.2`）。目前作为归档实验保留，不再做大功能扩张。
 
 ![v0.6.0 组合总览：虚构合成持仓、冻结公开净值来源、数据日期与右侧检视](docs/screenshots/app_v0.6.0.png)
 
@@ -32,8 +32,8 @@
 - **本地跑测试与离线校验**（无需联网、无需真实账户，默认走冻结公开快照 + 虚构合成持仓）：
 
 ```powershell
-git clone https://github.com/MAHONGHAO1/AI-Fund-Management-Platform.git
-cd AI-Fund-Management-Platform
+git clone https://github.com/MAHONGHAO1/Fund-Lens.git
+cd Fund-Lens
 uv sync --locked
 uv run --locked python -m pytest -q
 uv run --locked python scripts/verify_offline_fixtures.py
@@ -56,7 +56,7 @@ uv run --locked python -m fund_web
 
 - **适合谁**：想看数据溯源和 AI 输出校验怎么落地的开发者；全程离线可跑，默认使用虚构合成持仓和冻结的公开净值快照。
 - **运行方式**：本地 `127.0.0.1` 单机工作台，不连接券商或基金账户；内容仅作技术演示，不构成投资建议。
-- **想看主力维护的工具**：[RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) 和 [agent-shared-workspace](https://github.com/MAHONGHAO1/agent-shared-workspace)。
+- **想看主力维护的工具**：[RoboData](https://github.com/MAHONGHAO1/RoboData-Workbench) 和 [agent-shared-workspace](https://github.com/MAHONGHAO1/agent-shared-workspace)。
 
 ---
 

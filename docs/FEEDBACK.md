@@ -18,7 +18,7 @@
 4. 是否能打开 `http://127.0.0.1:8766/`，界面显示的版本与数据日期；
 5. 是否成功产出 `work/offline-fixture-verification.json`。
 
-不需要对方提供真实姓名或账号；如果对方同意公开，只记录其愿意公开的称呼与链接。也可以在仓库里直接使用 [独立复现报告](https://github.com/MAHONGHAO1/AI-Fund-Management-Platform/issues/new?template=reproduction.yml) issue 模板。
+不需要对方提供真实姓名或账号；如果对方同意公开，只记录其愿意公开的称呼与链接。也可以在仓库里直接使用 [独立复现报告](https://github.com/MAHONGHAO1/Fund-Lens/issues/new?template=reproduction.yml) issue 模板。
 
 ## 可直接发送的邀请文案
 

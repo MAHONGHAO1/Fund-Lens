@@ -1,6 +1,6 @@
 # 基金观察工作台 v0.3.0
 
-v0.3.0 是**界面布局重构版本**：把组合分析界面从「窄栏长页」重做为适配 1920×1080 / 1600×900 的固定 16:9 工作台。API 契约、Python 分析逻辑、数据口径、测试范围与「仅本机运行」边界均未改变。与具身平台 [v0.8.0](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v0.8.0) 共用同一套 Shell 规格。
+v0.3.0 是**界面布局重构版本**：把组合分析界面从「窄栏长页」重做为适配 1920×1080 / 1600×900 的固定 16:9 工作台。API 契约、Python 分析逻辑、数据口径、测试范围与「仅本机运行」边界均未改变。与具身平台 [v0.8.0](https://github.com/MAHONGHAO1/RoboData-Workbench/releases/tag/v0.8.0) 共用同一套 Shell 规格。
 
 设计参考：IBM Carbon 的 Shell 与 DataTable 五档行高（本次取 32px 档）、最多 5 个工具栏动作与固定表头，Ant Design Pro 的 `contentWidth: Fluid` 主区，以及 Weights & Biases 的检视面板分层。
 
@@ -10,7 +10,7 @@ v0.3.0 是**界面布局重构版本**：把组合分析界面从「窄栏长页
 - **全宽持仓表**：32px 行高、固定表头；收紧 KPI 与图表高度后，10 行在 1920×1080 首屏全部可见，最后一行不被状态条遮挡。
 - **行检视联动**：点击任意一行即在右侧更新绩效、净值来源、回退状态与计算说明，不跳页；搜索后按原始行索引回填，检视内容不会串位。
 - **不可用状态更有信息量**：近一年收益不可用时，原「正在加载／空图」区域改为带原因的说明块；保留「近一年收益」列并显示「不可用」，不隐藏列、不以 0.00% 代替。
-- **文档与截图**：新增两张 1920×1080 真实服务截图（组合总览、绩效与风险），README 增加「v0.3.0 · 16:9 固定工作台」章节与视角索引；[在线作品集展示页](https://mahonghao1.github.io/Embodied-AI-Data-Processing-Platform/) 同步更新。
+- **文档与截图**：新增两张 1920×1080 真实服务截图（组合总览、绩效与风险），README 增加「v0.3.0 · 16:9 固定工作台」章节与视角索引；[在线作品集展示页](https://mahonghao1.github.io/RoboData-Workbench/) 同步更新。
 
 ## 核验
 
@@ -34,4 +34,4 @@ v0.3.0 是**界面布局重构版本**：把组合分析界面从「窄栏长页
 - 服务仍只监听 `127.0.0.1`，不提供公网交互实例；面板拖拽与布局保存未实现。
 - v0.2.x 的截图与 7 秒 WebM 演示对应旧的长页布局，保留作迭代对照。
 
-本版本已于 2026-11-12 发布为 [GitHub Release v0.3.0](https://github.com/MAHONGHAO1/AI-Fund-Management-Platform/releases/tag/v0.3.0)。安装、启动与复现命令见 [README](../../README.md)。
+本版本已于 2026-11-12 发布为 [GitHub Release v0.3.0](https://github.com/MAHONGHAO1/Fund-Lens/releases/tag/v0.3.0)。安装、启动与复现命令见 [README](../../README.md)。
